@@ -72,7 +72,8 @@ const SECTIONS = [
   { value: 'KG', label: 'KG' },
   { value: 'NURSERY', label: 'Nursery' },
   { value: 'PRIMARY', label: 'Primary' },
-  { value: 'SECONDARY', label: 'Secondary' },
+  { value: 'JUNIOR_SECONDARY', label: 'Junior Secondary' },
+  { value: 'SENIOR_SECONDARY', label: 'Senior Secondary' },
 ];
 
 // ---------------------------------------------------------------------
